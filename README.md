@@ -14,8 +14,8 @@
 
 | Hệ điều hành | Tệp cài đặt | Ghi chú |
 |---|---|---|
-| **Windows 10/11** (64-bit) | [TAKI-Virtual-Phone-1.0.0-win-x64.exe](https://github.com/TakiAcademy-AI/taki-virtual-phone-releases/releases/download/v1.0.0/TAKI-Virtual-Phone-1.0.0-win-x64.exe) | Bộ cài đầy đủ, đã chạy thử với máy Android 14 thật |
-| **Linux** (x64) | [TAKI-Virtual-Phone-1.0.0-linux-x64.tar.gz](https://github.com/TakiAcademy-AI/taki-virtual-phone-releases/releases/download/v1.0.0/TAKI-Virtual-Phone-1.0.0-linux-x64.tar.gz) | Bản nén, giải nén là chạy (thử nghiệm) |
+| **Windows 10/11** (64-bit) | [TAKI-Virtual-Phone-1.0.1-win-x64.exe](https://github.com/TakiAcademy-AI/taki-virtual-phone-releases/releases/download/v1.0.1/TAKI-Virtual-Phone-1.0.1-win-x64.exe) | Bộ cài đầy đủ, đã chạy thử với máy Android 14 thật |
+| **Linux** (x64) | [TAKI-Virtual-Phone-1.0.1-linux-x64.tar.gz](https://github.com/TakiAcademy-AI/taki-virtual-phone-releases/releases/download/v1.0.1/TAKI-Virtual-Phone-1.0.1-linux-x64.tar.gz) | Bản nén, giải nén là chạy (thử nghiệm) |
 | **macOS** (Apple Silicon / Intel) | Sắp có | Bản `.dmg` sẽ được bổ sung vào trang [Releases](https://github.com/TakiAcademy-AI/taki-virtual-phone-releases/releases) |
 
 Mã SHA-256 của từng tệp nằm trong `SHA256SUMS.txt` ở trang phát hành, dùng để kiểm tra tệp tải về còn nguyên vẹn.
@@ -79,14 +79,14 @@ Tạo điện thoại ảo mới với tên, RAM, proxy tùy chọn; mỗi máy 
 ### 1. Cài ứng dụng
 
 **Windows**
-1. Tải `TAKI-Virtual-Phone-1.0.0-win-x64.exe` và chạy.
+1. Tải `TAKI-Virtual-Phone-1.0.1-win-x64.exe` và chạy.
 2. Bộ cài chưa được ký số nên Windows SmartScreen có thể cảnh báo: chọn **More info → Run anyway** (Thông tin thêm → Vẫn chạy).
 3. Chọn thư mục cài đặt, mở **TAKI Virtual Phone** từ màn hình Desktop hoặc menu Start.
 
 **Linux**
 ```bash
-tar -xzf TAKI-Virtual-Phone-1.0.0-linux-x64.tar.gz
-cd TAKI-Virtual-Phone-1.0.0-linux-x64
+tar -xzf TAKI-Virtual-Phone-1.0.1-linux-x64.tar.gz
+cd TAKI-Virtual-Phone-1.0.1-linux-x64
 ./taki-virtual-phone
 ```
 Nếu ứng dụng báo lỗi *SUID sandbox* (thường gặp trên Ubuntu 24.04 trở lên), chạy `./taki-virtual-phone --no-sandbox`, hoặc cấp quyền cho tệp sandbox một lần: `sudo chown root:root chrome-sandbox && sudo chmod 4755 chrome-sandbox`.
